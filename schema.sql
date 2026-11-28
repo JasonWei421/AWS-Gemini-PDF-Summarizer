@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS documents (
+ id SERIAL PRIMARY KEY,
+ filename VARCHAR(255) NOT NULL,
+ s3_key VARCHAR(512) NOT NULL,
+ summary TEXT,
+ status VARCHAR(50) NOT NULL DEFAULT 'completed',
+ uploaded_at TIMESTAMP NOT NULL
+);
